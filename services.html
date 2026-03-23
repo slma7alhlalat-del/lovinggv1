@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>موقع الفندق</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- مكتبة Leaflet للخريطة -->
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+
+  <style>
+    #map {
+      height: 500px;
+      width: 100%;
+      margin-bottom: 20px;
+      border-radius: 10px;
+    }
+    .main-title {
+      color: red;       
+      font-size: 24px;
+      font-weight: bold;
+      margin-bottom: 15px;
+    }
+    .page-navigation {
+      margin-top: 20px;
+      display: flex;
+      justify-content: space-between;
+    }
+    .nav-btn {
+      background-color: #ff4d4d; 
+      color: white;
+      padding: 10px 20px;
+      text-decoration: none;
+      border-radius: 5px;
+    }
+    .nav-btn:hover {
+      background-color: #e60000;
+    }
+  </style>
+</head>
+<body>
+
+<nav></nav>
+
+<div class="container">
+  <h2 class="main-title">موقع الفندق في عمان</h2>
+  <div id="map"></div>
+</div>
+
+<div class="page-navigation">
+  <a href="booking.html" class="nav-btn">⟵ الصفحة السابقة</a>
+  <a href="contact.html" class="nav-btn">الصفحة التالية ⟶</a>
+</div>
+
+<footer>© Loving Homes</footer>
+
+<script>
+  // إنشاء الخريطة وتحديد الموقع على عمان
+  var map = L.map('map').setView([31.9539, 35.9106], 15);
+
+  // إضافة خرائط OpenStreetMap
+  L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png', {
+    maxZoom: 19,
+    attribution: '© OpenStreetMap'
+  }).addTo(map);
+
+  // إضافة علامة على موقع الفندق
+  L.marker([31.9539, 35.9106]).addTo(map)
+    .bindPopup('<b>فندق رعاية الحيوانات الأليفة</b><br>مرحبا بكم!')
+    .openPopup();
+</script>
+
+</body>
+</html>

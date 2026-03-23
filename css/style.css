@@ -1,0 +1,100 @@
+/* تنسيقات عامة */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  direction: rtl; /* للغة العربية */
+  margin: 0;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+/* القائمة العلوية */
+nav {
+  background-color: #ffffff;
+  padding: 15px 5%;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+nav a {
+  text-decoration: none;
+  color: #444;
+  margin: 0 10px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+nav a:hover {
+  color: #ff4d4d;
+}
+
+/* الهيرو (الصورة الرئيسية) */
+.hero {
+  position: relative;
+  text-align: center;
+  color: white;
+}
+
+.hero-img {
+  width: 100%;
+  height: 450px;
+  object-fit: cover;
+  filter: brightness(70%);
+}
+
+.hero-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  font-size: 3rem;
+  text-shadow: 2px 2px 10px rgba(0,0,0,0.5);
+}
+
+/* الكروت (للمعرض والخدمات) */
+.container {
+  padding: 40px 10%;
+}
+
+.card {
+  background: white;
+  border-radius: 15px;
+  padding: 20px;
+  margin-bottom: 20px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+  transition: transform 0.3s;
+  display: inline-block;
+  width: 30%; /* لتظهر بجانب بعضها */
+  margin: 1%;
+  vertical-align: top;
+}
+
+.card:hover {
+  transform: translateY(-5px);
+}
+
+.card img {
+  width: 100%;
+  border-radius: 10px;
+}
+
+/* الأزرار */
+.btn, .nav-btn {
+  background: linear-gradient(45deg, #ff4d4d, #ff8080);
+  color: white;
+  padding: 12px 25px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  text-decoration: none;
+  display: inline-block;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  box-shadow: 0 5px 15px rgba(255, 77, 77, 0.4);
+}
